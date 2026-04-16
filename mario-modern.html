@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+  <title>FullScreenMario — GitHub Pages Build</title>
+  <link href="mario.css" rel="stylesheet">
+  <link href="modern-browser.css" rel="stylesheet">
+  <script type="module" src="src-modern/main.mjs"></script>
+</head>
+<body>
+  <div id="modern-topbar">
+    <div class="modern-brand">FullScreenMario Pages Build</div>
+    <div class="modern-actions">
+      <button id="modern-toggle-ui" class="modern-icon-btn" type="button">UI</button>
+      <button id="modern-fullscreen" class="modern-icon-btn" type="button">⛶</button>
+    </div>
+  </div>
+
+  <div id="modern-hint">Слева — движение, справа — прыжок. Маленькая кнопка — бег.</div>
+  <div id="modern-error" hidden></div>
+
+  <div id="modern-touch-zones" aria-hidden="true">
+    <div class="modern-zone zone-left" data-zone="left"></div>
+    <div class="modern-zone zone-right" data-zone="right"></div>
+    <div class="modern-zone zone-jump" data-zone="jump"></div>
+    <div class="modern-zone zone-sprint" data-zone="sprint"></div>
+  </div>
+
+  <div id="modern-touch-controls" aria-label="Touch controls">
+    <div class="modern-pad modern-move">
+      <button class="modern-btn dir-btn" data-key="37">◀</button>
+      <button class="modern-btn dir-btn" data-key="39">▶</button>
+    </div>
+    <div class="modern-pad modern-action">
+      <button class="modern-btn sprint-btn" data-key="16">B</button>
+      <button class="modern-btn jump-btn" data-key="38">A</button>
+    </div>
+  </div>
+</body>
+</html>
